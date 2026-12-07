@@ -1,0 +1,107 @@
+
+/* ==========================================
+   THECAMPUS — TOPBAR
+========================================== */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    height: var(--topbar-height);
+    padding: 0 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+.topbar-title {
+    font-size: var(--font-lg);
+    font-weight: 600;
+}
+
+.topbar-search {
+    width: 320px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 12px;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-md);
+}
+
+.topbar-search input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-size: var(--font-sm);
+}
+
+.topbar-search input::placeholder {
+    color: var(--text-muted);
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.topbar-notifications {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: var(--text-secondary);
+    border-radius: var(--radius-md);
+    font-size: 19px;
+
+    transition: var(--transition-fast);
+}
+
+.topbar-notifications:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.topbar-avatar {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--brand-active);
+    color: var(--brand-soft);
+    border-radius: 50%;
+
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        padding: 0 18px;
+    }
+
+    .topbar-search {
+        width: 180px;
+    }
+}
