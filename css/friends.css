@@ -1,0 +1,324 @@
+/* ==========================================
+   THECAMPUS — FRIENDS PAGE
+========================================== */
+
+.friends-page {
+  padding: 28px 32px 48px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* HEADER BANNER */
+
+.friends-header-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 28px;
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.friends-header-card h2 {
+  font-size: var(--font-xl);
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  margin-bottom: 4px;
+}
+
+.friends-header-card p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+}
+
+.friends-stats {
+  display: flex;
+  gap: 12px;
+}
+
+.friend-stat-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 86px;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+}
+
+.friend-stat-pill.accent {
+  background: var(--brand-active);
+  border-color: rgba(241, 127, 146, 0.3);
+}
+
+.friend-stat-pill strong {
+  font-size: var(--font-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.friend-stat-pill.accent strong {
+  color: var(--brand-soft);
+}
+
+.friend-stat-pill span {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* CONTROLS */
+
+.friends-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.friends-search-box {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+  display: flex;
+  align-items: center;
+}
+
+.friends-search-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--text-muted);
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.friends-search-box input {
+  width: 100%;
+  padding: 10px 14px 10px 38px;
+  background: var(--bg-sidebar);
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  font-size: var(--font-sm);
+  transition: var(--transition-fast);
+}
+
+.friends-search-box input::placeholder {
+  color: var(--text-muted);
+}
+
+.friends-search-box input:focus {
+  border-color: var(--brand-soft);
+  outline: none;
+}
+
+.friends-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  flex-wrap: wrap;
+}
+
+.friends-tab {
+  padding: 8px 14px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--font-xs);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.friends-tab:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.friends-tab.active {
+  background: var(--brand-active);
+  color: var(--brand-soft);
+}
+
+/* GRID & CARDS */
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.friend-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  transition: var(--transition-fast);
+}
+
+.friend-card:hover {
+  border-color: rgba(241, 127, 146, 0.35);
+  transform: translateY(-2px);
+}
+
+.friend-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.friend-avatar {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-active);
+  color: var(--brand-soft);
+  border: 1px solid rgba(241, 127, 146, 0.25);
+  border-radius: 50%;
+  font-size: var(--font-md);
+  font-weight: 700;
+}
+
+.friend-status-dot {
+  position: absolute;
+  bottom: 1px;
+  right: 1px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-sidebar);
+  background: var(--text-muted);
+}
+
+.friend-status-dot.online {
+  background: var(--status-online);
+}
+
+.friend-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.friend-info h3 {
+  font-size: var(--font-md);
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-major {
+  font-size: var(--font-xs);
+  color: var(--brand-soft);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.friend-bio {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+
+.friend-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.friend-tag {
+  padding: 3px 9px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+}
+
+.friend-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-primary);
+}
+
+.friend-btn {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-xs);
+  font-weight: 600;
+  text-align: center;
+  transition: var(--transition-fast);
+}
+
+.friend-btn-primary {
+  background: var(--brand-primary);
+  color: #ffffff;
+}
+
+.friend-btn-primary:hover {
+  background: var(--brand-hover);
+}
+
+.friend-btn-secondary {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+}
+
+.friend-btn-secondary:hover {
+  background: var(--bg-hover);
+}
+
+.friend-btn-danger {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-primary);
+  flex: 0 0 auto;
+  padding: 9px 12px;
+}
+
+.friend-btn-danger:hover {
+  color: var(--status-error);
+  border-color: var(--status-error);
+}
+
+.friends-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px 20px;
+  background: var(--bg-sidebar);
+  border: 1px dashed var(--border-primary);
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+@media (max-width: 768px) {
+  .friends-page {
+    padding: 20px 16px 36px;
+  }
+}

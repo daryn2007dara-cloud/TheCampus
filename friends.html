@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+    <link rel="stylesheet" href="css/topbar.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/friends.css" />
+
+    <title>Friends — TheCampus</title>
+  </head>
+  <body data-page="friends">
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+      <div id="topbar-container"></div>
+
+      <section class="friends-page">
+        <!-- HEADER BANNER -->
+        <section class="friends-header-card">
+          <div>
+            <h2>Campus Network</h2>
+            <p>Connect with Cardiff University classmates, study partners, and club members.</p>
+          </div>
+
+          <div class="friends-stats">
+            <div class="friend-stat-pill">
+              <strong id="friends-count">4</strong>
+              <span>Friends</span>
+            </div>
+            <div class="friend-stat-pill accent">
+              <strong id="requests-count">2</strong>
+              <span>Requests</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTROLS: SEARCH + TABS -->
+        <section class="friends-controls">
+          <div class="friends-search-box">
+            <span class="friends-search-icon">⌕</span>
+            <input
+              type="text"
+              id="friends-search-input"
+              placeholder="Search by name, major, or year..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="friends-tabs">
+            <button class="friends-tab active" data-tab="all">
+              My Friends (<span id="tab-all-count">4</span>)
+            </button>
+            <button class="friends-tab" data-tab="online">
+              Online (<span id="tab-online-count">2</span>)
+            </button>
+            <button class="friends-tab" data-tab="requests">
+              Requests (<span id="tab-requests-count">2</span>)
+            </button>
+            <button class="friends-tab" data-tab="discover">
+              Discover Students
+            </button>
+          </div>
+        </section>
+
+        <!-- GRID CONTAINER -->
+        <div class="friends-grid" id="friends-grid">
+          <!-- Rendered dynamically by js/friends.js -->
+        </div>
+      </section>
+    </main>
+
+    <script src="js/sidebar.js"></script>
+    <script src="js/topbar.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/friends.js"></script>
+  </body>
+</html>

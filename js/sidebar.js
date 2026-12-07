@@ -7,7 +7,7 @@ if (sidebarContainer) {
     { name: "Feed", icon: "⌂", page: "feed", href: "index.html" },
     { name: "Chats", icon: "▤", page: "chats", href: "chats.html" },
     { name: "Search", icon: "⌕", page: "search", href: "#" },
-    { name: "Friends", icon: "♧", page: "friends", href: "#" },
+    { name: "Friends", icon: "♧", page: "friends", href: "friends.html" },
     { name: "Communities", icon: "◉", page: "communities", href: "#" },
     { name: "Events", icon: "▦", page: "events", href: "#" },
     { name: "Notifications", icon: "♢", page: "notifications", href: "#" },
