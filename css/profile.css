@@ -690,3 +690,34 @@
 .back-to-home:hover {
     color: #D20B3B;
 }
+/* SIDEBAR INTEGRATION */
+
+.profile-page {
+    margin-left: 0;
+}
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 76px;
+        width: calc(100% - 76px);
+    }
+}
+/* FIX: SIDEBAR PROFILE AVATAR */
+
+.sidebar .profile-avatar {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
