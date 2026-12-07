@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | InCampus</title>
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/topbar.css">
+
+    <!-- Profile styles -->
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+
+    <!-- Main application layout -->
+    <div class="app-layout">
+
+        <!-- Sidebar will be integrated here -->
+
+        <!-- Main content -->
+        <main class="main-content">
+
+            <!-- Topbar will be integrated here -->
+
+            <section class="profile-page">
+                <a href="index.html" class="back-to-home">
+    ← Back to Main Page
+</a>
+
+                <header class="profile-page-header">
+                    <div>
+                        <h1>My Profile</h1>
+                        <p>Manage your university identity and connections.</p>
+                    </div>
+                </header>
+
+                
+<!-- Profile Hero -->
+<section class="profile-hero">
+
+    
+<div class="profile-avatar" id="profile-avatar">
+    <span id="avatar-initials">AM</span>
+    <img id="profile-image" src="" alt="Profile picture">
+</div>
+
+
+    <div class="profile-main-info">
+        <h2 id="profile-name">Alex Morgan</h2>
+        <p class="profile-university">Cardiff University</p>
+
+        <div class="profile-tags">
+            <span>Computer Science</span>
+            <span>Year 1</span>
+        </div>
+
+        <p class="profile-bio">
+            Computer Science student interested in artificial intelligence,
+            programming and modern technology.
+        </p>
+
+        <p class="profile-location">
+            Cardiff, United Kingdom
+        </p>
+    </div>
+
+    <div class="profile-actions">
+        <button id="edit-profile-btn" class="edit-profile-btn">
+            Edit Profile
+        </button>
+
+        <button id="settings-btn" class="settings-btn">
+            Settings
+        </button>
+    </div>
+
+</section>
+
+
+<!-- Profile Information -->
+<section class="profile-information">
+
+    <div class="profile-info-card">
+        <h3>Academic Information</h3>
+
+        <div class="info-item">
+            <span>University</span>
+            <strong>Cardiff University</strong>
+        </div>
+
+        <div class="info-item">
+            <span>Course</span>
+            <strong>Computer Science</strong>
+        </div>
+
+        <div class="info-item">
+            <span>Academic Year</span>
+            <strong>Year 1</strong>
+        </div>
+    </div>
+
+
+    <div class="profile-info-card">
+        <h3>Interests</h3>
+
+        <div class="interest-tags">
+            <span>Artificial Intelligence</span>
+            <span>Programming</span>
+            <span>Machine Learning</span>
+            <span>Cybersecurity</span>
+            <span>Technology</span>
+        </div>
+    </div>
+
+
+    <div class="profile-info-card">
+        <h3>Communities</h3>
+
+        <div class="community-item">
+            <div>
+                <strong>AI & Machine Learning</strong>
+                <p>Technology Community</p>
+            </div>
+        </div>
+
+        <div class="community-item">
+            <div>
+                <strong>Programming Society</strong>
+                <p>Student Community</p>
+            </div>
+        </div>
+
+        <div class="community-item">
+            <div>
+                <strong>Cardiff International Students</strong>
+                <p>University Community</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Profile Activity -->
+<section class="profile-activity">
+
+    <div class="profile-tabs">
+
+        <button class="profile-tab active" data-tab="posts">
+            Posts
+        </button>
+
+        <button class="profile-tab" data-tab="about">
+            About
+        </button>
+
+        <button class="profile-tab" data-tab="communities">
+            Communities
+        </button>
+
+    </div>
+
+
+    <!-- Posts Tab -->
+    <div class="profile-tab-content active" id="posts">
+
+        <h3>My Posts</h3>
+
+        
+<article class="profile-post" data-post-id="alex-post-1">
+
+    <div class="post-author">
+        <div class="post-avatar">AM</div>
+
+        <div>
+            <strong>Alex Morgan</strong>
+            <p>2 hours ago · Student Life</p>
+        </div>
+    </div>
+
+    <p class="post-text">
+        Just finished my first programming project at Cardiff University.
+        Looking forward to learning more about Python!
+    </p>
+
+    <div class="post-interactions">
+
+        <button class="like-btn" type="button">
+            <span class="like-icon">♡</span>
+            <span class="like-count">24</span> Likes
+        </button>
+
+        <button class="comment-toggle-btn" type="button">
+            <span class="comment-count">5</span> Comments
+        </button>
+
+    </div>
+
+    <div class="comments-section">
+
+        <div class="comments-list">
+            <div class="comment-item">
+                <strong>Emily Carter</strong>
+                <p>Congratulations! Keep it up!</p>
+            </div>
+
+            <div class="comment-item">
+                <strong>Oliver Davies</strong>
+                <p>Python is a great language to start with.</p>
+            </div>
+        </div>
+
+        <form class="comment-form">
+
+            <input
+                type="text"
+                class="comment-input"
+                placeholder="Write a comment..."
+                required
+            >
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </div>
+
+</article>
+
+
+    </div>
+
+
+    <!-- About Tab -->
+    <div class="profile-tab-content" id="about">
+
+        <h3>About Alex</h3>
+
+        <p>
+            Computer Science student at Cardiff University.
+            Interested in AI, software development and cybersecurity.
+        </p>
+
+    </div>
+
+
+    <!-- Communities Tab -->
+    <div class="profile-tab-content" id="communities">
+
+        <h3>My Communities</h3>
+
+        <p>AI & Machine Learning</p>
+        <p>Programming Society</p>
+        <p>Cardiff International Students</p>
+
+    </div>
+
+</section>
+
+<!-- Edit Profile Modal -->
+<div class="profile-modal" id="profile-modal">
+
+    <div class="profile-modal-content">
+
+        <div class="modal-header">
+            <h2>Edit Profile</h2>
+            <button id="close-modal-btn" type="button">&times;</button>
+        </div>
+
+        <form id="edit-profile-form">
+
+            <label for="edit-name">Full Name</label>
+            <input type="text" id="edit-name" required>
+
+            <label for="edit-course">Course</label>
+            <input type="text" id="edit-course" required>
+
+            <label for="edit-year">Academic Year</label>
+            <select id="edit-year">
+                <option>Foundation Year</option>
+                <option>Year 1</option>
+                <option>Year 2</option>
+                <option>Year 3</option>
+            </select>
+
+            <label for="edit-location">Location</label>
+            <input type="text" id="edit-location">
+
+            <label for="edit-bio">Biography</label>
+            <textarea id="edit-bio" rows="4"></textarea>
+
+<label for="profile-picture-input">Profile Picture</label>
+<input
+    type="file"
+    id="profile-picture-input"
+    accept="image/png, image/jpeg, image/webp"
+>
+<div class="image-preview">
+    <img id="image-preview" src="" alt="New profile picture preview">
+</div>
+
+
+            <div class="modal-actions">
+                <button type="button" id="cancel-edit-btn">Cancel</button>
+                <button type="submit">Save Changes</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/theme.js" defer></script>
+    <script src="js/profile.js" defer></script>
+
+</body>
+</html>
