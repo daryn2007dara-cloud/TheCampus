@@ -161,3 +161,47 @@ textarea:focus-visible {
     outline: 2px solid var(--brand-soft);
     outline-offset: 3px;
 }
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+
+    padding: 0 36px 40px;
+}
+
+.main-content > .page-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   THECAMPUS — LIGHT THEME
+========================================== */
+
+:root[data-theme="light"] {
+    --bg-primary: #F5F4F5;
+    --bg-sidebar: #FFFFFF;
+    --bg-secondary: #FFFFFF;
+    --bg-hover: #F0ECEF;
+
+    --brand-primary: #D20B3B;
+    --brand-hover: #B90A34;
+    --brand-soft: #D20B3B;
+    --brand-active: #F9E5EA;
+
+    --text-primary: #242126;
+    --text-secondary: #625C65;
+    --text-muted: #89828C;
+
+    --border-primary: #E5E1E5;
+
+    --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.06);
+
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+}

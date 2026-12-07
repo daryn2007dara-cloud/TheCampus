@@ -1,21 +1,20 @@
-
 const topbarContainer = document.getElementById("topbar-container");
 
 if (topbarContainer) {
-    const currentPage = document.body.dataset.page || "feed";
+  const currentPage = document.body.dataset.page || "feed";
 
-    const pageTitles = {
-        feed: "Feed",
-        chats: "Chats",
-        search: "Search",
-        friends: "Friends",
-        communities: "Communities",
-        events: "Events",
-        notifications: "Notifications",
-        profile: "Profile"
-    };
+  const pageTitles = {
+    feed: "Feed",
+    chats: "Chats",
+    search: "Search",
+    friends: "Friends",
+    communities: "Communities",
+    events: "Events",
+    notifications: "Notifications",
+    profile: "Profile",
+  };
 
-    topbarContainer.innerHTML = `
+  topbarContainer.innerHTML = `
         <header class="topbar">
 
             <h1 class="topbar-title">
@@ -31,17 +30,31 @@ if (topbarContainer) {
                 >
             </div>
 
-            <div class="topbar-actions">
-                <button
-                    class="topbar-notifications"
-                    aria-label="Notifications"
-                    type="button"
-                >
-                    ♢
-                </button>
+            
+<div class="topbar-actions">
 
-                <div class="topbar-avatar">AM</div>
-            </div>
+    <button
+        class="topbar-theme"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch theme"
+        title="Switch theme"
+    >
+        ☼
+    </button>
+
+    <button
+        class="topbar-notifications"
+        aria-label="Notifications"
+        type="button"
+    >
+        ♢
+    </button>
+
+    <div class="topbar-avatar">AM</div>
+
+</div>
+
 
         </header>
     `;

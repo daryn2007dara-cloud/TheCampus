@@ -1,0 +1,85 @@
+
+/* ==========================================
+   THECAMPUS — RESPONSIVE DESIGN
+========================================== */
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+    :root {
+        --sidebar-width: 220px;
+    }
+
+    .main-content {
+        padding: 0 24px 32px;
+    }
+
+    .topbar {
+        padding: 0 24px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    :root {
+        --sidebar-width: 76px;
+    }
+
+    .sidebar {
+        width: var(--sidebar-width);
+        padding: 24px 10px;
+    }
+
+    .brand-name,
+    .sidebar-university,
+    .sidebar-label,
+    .sidebar-link span:not(.sidebar-icon),
+    .profile-info {
+        display: none;
+    }
+
+    .sidebar-brand,
+    .sidebar-link,
+    .profile-link {
+        justify-content: center;
+    }
+
+    .main-content {
+        margin-left: var(--sidebar-width);
+        width: calc(100% - var(--sidebar-width));
+        padding: 0 16px 24px;
+    }
+
+    .topbar {
+        padding: 0 16px;
+    }
+
+    .topbar-search {
+        width: 160px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .topbar {
+        gap: 10px;
+    }
+
+    .topbar-title {
+        font-size: var(--font-md);
+    }
+
+    .topbar-search {
+        width: 130px;
+    }
+
+    .topbar-actions {
+        gap: 6px;
+    }
+
+    .main-content {
+        padding: 0 12px 20px;
+    }
+}

@@ -105,3 +105,26 @@
         width: 180px;
     }
 }
+
+
+.topbar-theme {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    border-radius: var(--radius-md);
+    font-size: 20px;
+
+    transition: var(--transition-fast);
+}
+
+.topbar-theme:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
