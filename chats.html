@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+    <link rel="stylesheet" href="css/chats.css" />
+    <title>Chats — TheCampus</title>
+  </head>
+  <body data-page="chats">
+    <div id="sidebar-container"></div>
+
+    <main class="chats-layout" id="chats-layout">
+      <!-- VIEW 1: FULL-WIDTH CONVERSATIONS FOLDER LIST -->
+      <section class="chats-list-view" id="chats-list-view">
+        <div class="chats-list-container">
+          <div class="chats-list-header">
+            <div class="chats-title-row">
+              <div>
+                <h1>Messages</h1>
+                <p class="chats-subtitle">Cardiff University Campus Chat</p>
+              </div>
+              <span class="chats-badge" id="unread-total-badge">3 unread</span>
+            </div>
+
+            <div class="chats-controls-row">
+              <div class="chats-search-box">
+                <span class="chats-search-icon">⌕</span>
+                <input
+                  type="text"
+                  id="chat-search-input"
+                  placeholder="Search students, courses, or groups..."
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="chats-tabs">
+                <button class="chat-tab active" data-filter="all">All</button>
+                <button class="chat-tab" data-filter="direct">Direct</button>
+                <button class="chat-tab" data-filter="groups">Groups</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chats-conversation-list" id="conversation-list">
+            <!-- Populated dynamically by js/chats.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: FULL-SCREEN ACTIVE CHAT WINDOW -->
+      <section class="chat-window-view hidden" id="chat-window-view">
+        <header class="chat-window-header" id="chat-window-header">
+          <div class="chat-header-left">
+            <button
+              type="button"
+              class="chat-back-btn"
+              id="chat-back-btn"
+              aria-label="Back to all chats"
+            >
+              <span class="back-arrow">←</span>
+              <span>Chats</span>
+            </button>
+
+            <div class="chat-header-divider"></div>
+
+            <div class="chat-peer-info">
+              <div class="chat-avatar" id="active-chat-avatar">
+                <span>AK</span>
+                <span class="status-dot online"></span>
+              </div>
+              <div>
+                <h2 id="active-chat-name">Amina Kassymova</h2>
+                <p id="active-chat-meta">Computer Science • Online</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-header-actions">
+            <button
+              type="button"
+              class="chat-icon-btn"
+              id="clear-chat-btn"
+              title="Reset demo chats"
+            >
+              ↺
+            </button>
+          </div>
+        </header>
+
+        <div class="chat-messages-area" id="chat-messages-area">
+          <div class="chat-messages-inner" id="chat-messages-inner">
+            <!-- Messages rendered dynamically by js/chats.js -->
+          </div>
+        </div>
+
+        <form class="chat-input-bar" id="chat-input-form">
+          <div class="chat-input-inner">
+            <input
+              type="text"
+              id="chat-message-input"
+              placeholder="Write a message..."
+              autocomplete="off"
+            />
+            <button type="submit" class="chat-send-btn" id="chat-send-btn">
+              Send
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/sidebar.js"></script>
+    <script src="js/chats.js"></script>
+  </body>
+</html>
