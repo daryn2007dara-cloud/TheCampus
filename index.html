@@ -14,8 +14,9 @@
     <link rel="stylesheet" href="css/topbar.css" />
     <link rel="stylesheet" href="css/components.css" />
     <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/feed.css" />
 
-    <title>Document</title>
+    <title>TheCampus</title>
   </head>
   <body>
     <body data-page="feed">
@@ -24,10 +25,174 @@
       <main class="main-content">
         <div id="topbar-container"></div>
 
-        <div class="page-content">
-          <h1>Welcome to TheCampus</h1>
-          <p>Your university, your community.</p>
-        </div>
+        <section class="feed-page">
+          <!-- WELCOME -->
+          <section class="feed-welcome">
+            <div>
+              <h2>Welcome back, Alex</h2>
+              <p>What's happening at your university today?</p>
+            </div>
+
+            <span class="welcome-date">Your Campus</span>
+          </section>
+
+          <!-- CREATE POST -->
+          <section class="create-post card">
+            <div class="create-post-header">
+              <div class="avatar">AM</div>
+
+              <input
+                type="text"
+                id="post-input"
+                placeholder="Share something with your campus..."
+                aria-label="Write a post"
+              />
+            </div>
+
+            <div class="create-post-footer">
+              <div class="post-tools">
+                <button class="post-tool" type="button">Photo</button>
+
+                <button class="post-tool" type="button">Discussion</button>
+
+                <button class="post-tool" type="button">Announcement</button>
+              </div>
+
+              <button class="btn btn-primary" id="publish-post">Publish</button>
+            </div>
+          </section>
+
+          <!-- FEED HEADER -->
+          <section class="feed-section">
+            <div class="feed-heading">
+              <div>
+                <h2>Campus Feed</h2>
+                <p>Discover what's happening around you.</p>
+              </div>
+            </div>
+
+            <div class="feed-filters">
+              <button class="feed-filter active" data-filter="all">
+                All posts
+              </button>
+
+              <button class="feed-filter" data-filter="university">
+                University
+              </button>
+
+              <button class="feed-filter" data-filter="community">
+                Communities
+              </button>
+            </div>
+
+            <!-- POSTS -->
+
+            <div class="posts-container" id="posts-container">
+              <!-- PHOTO ANNOUNCEMENT -->
+              <article class="post-card" data-category="university">
+                <div class="post-header">
+                  <div class="avatar avatar-lg">CU</div>
+
+                  <div class="post-author">
+                    <strong>Cardiff University</strong>
+                    <span>Official Announcement · 2 hours ago</span>
+                  </div>
+                </div>
+
+                <div class="post-content">
+                  <h2 class="post-title">Welcome Week 2026 is coming.</h2>
+
+                  <p>
+                    Get ready to meet new people, explore student societies and
+                    discover everything happening around campus. We have
+                    prepared a week full of activities, events and opportunities
+                    to connect.
+                  </p>
+                </div>
+
+                <div class="post-gallery">
+                  <img
+                    src="assets/images/image1.jpg"
+                    alt="Students attending a university event"
+                  />
+
+                  <img
+                    src="assets/images/image2.jpg"
+                    alt="University campus and student activities"
+                  />
+                </div>
+
+                <div class="post-description">
+                  <strong>Your university journey starts here.</strong>
+                  <p>
+                    Meet the community, find your people and make your first
+                    week unforgettable.
+                  </p>
+
+                  <details class="post-more">
+                    <summary>Read more</summary>
+                    <p>
+                      More information about the schedule, registration and
+                      activities will be announced soon. Keep an eye on
+                      university updates.
+                    </p>
+                  </details>
+                </div>
+
+                <div class="post-footer">
+                  <button class="post-action" type="button">Like · 28</button>
+                  <button class="post-action" type="button">Comment · 6</button>
+                  <button class="post-action" type="button">Share</button>
+                </div>
+              </article>
+
+              <!-- TEXT DISCUSSION -->
+              <article class="post-card" data-category="community">
+                <div class="post-header">
+                  <div class="avatar">AM</div>
+
+                  <div class="post-author">
+                    <strong>Alex Morgan</strong>
+                    <span>Computer Science · 35 min ago</span>
+                  </div>
+                </div>
+
+                <div class="post-content">
+                  <h2 class="post-title">
+                    I think we should start a university-wide coding community.
+                  </h2>
+
+                  <p>
+                    Not just another group chat. A place where students can
+                    share projects, find teammates, ask questions and actually
+                    build things together.
+                  </p>
+
+                  <p>
+                    Imagine having one place to discover what other students are
+                    working on, collaborate on projects and learn from each
+                    other.
+                  </p>
+
+                  <details class="post-more">
+                    <summary>Read more</summary>
+                    <p>
+                      We could organise small hackathons, project showcases and
+                      weekly coding sessions. It would be open to beginners and
+                      experienced developers alike.
+                    </p>
+                  </details>
+                </div>
+
+                <div class="post-footer">
+                  <button class="post-action" type="button">Like · 12</button>
+                  <button class="post-action" type="button">Comment · 4</button>
+                  <button class="post-action" type="button">Share</button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </section>
       </main>
 
       <script src="js/sidebar.js"></script>
